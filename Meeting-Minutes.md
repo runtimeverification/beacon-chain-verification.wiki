@@ -1,3 +1,13 @@
+## Meeting 2020-02-04
+- Went over the model specs of Casper in Coq https://github.com/runtimeverification/beacon-chain-verification/tree/master/casper/coq
+- Made good progress on the dynamic model.  The current progress can be found here: https://github.com/runtimeverification/beacon-chain-verification/tree/master/dynamic  We will improve it a bit more, and should be able to submit the first milestone deliverables (i.e., the initial static and dynamic models) by end of this week.
+
+## Meeting 2020-02-28
+- For the static model, we have been working on developing the model and proofs in both K and Coq over the last period. While the focus was initially on developing them in K, we realized that properly developing the infrastructure needed to simulate these proofs in K is likely going to require more time than originally anticipated, resulting in extended delays. So we decided to switch our focus to Coq for the static model only, where we have been merging the two Casper models we developed previously and updating the safety and liveness proofs (work-in-progress Coq specifications are available in the repo). This of course does not change the objectives or the tasks laid out for the static model in any significant way, nor does it alter the project’s timeline. In particular, we still intend to have the first deliverable (initial versions of the static model in Coq and the dynamic model in K) ready by the end of the week (or early next week at the latest). We would be glad to discuss this further live If needed this week, or here in the channel. The plan for next week’s meeting is to go over the Coq and K specs of the models.
+
+## Meeting 2020-02-21
+- A quick progress update
+
 ## Meeting 2020-01-14
 - Discussed briefly some additional, more recent resources on Eth2 Phase 0 that can be useful for the project
 - Martin might pick up updating the specs to the now-frozen 0.10 specs. Support will be provided as needed.
