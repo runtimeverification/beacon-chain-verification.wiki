@@ -1,3 +1,23 @@
+## Meeting 2020-02-11
+
+### Extending k-beacon-chain to check for Uint64 Overflow Computations
+ 
+- Discussed methods to extend the k-beacon-chain (concrete model) to check for Uint64 overflows/underflows, as this has recently turned out to be a potential issue for actual clients.
+- Current checks exist in the python specs but they are rather coarse and do not cover the intermediate computations. 
+- The goal is to understand the options we have to have these checks specified in k-beacon-chain. If this turns out to be doable in reasonable time, the python specs may refer implementers to how these checks are made in k-beacon-chain, increasing awareness about them.
+- The general options are:
+  - Symbolic verification: non-trivial, requires effort and time, may not be fully automatic (plus we will have to address some technical issues using k-beacon-chain on the Haskell backend)
+  - Sub-typing an type-checking: Instead of arbitrary integers, define bounded integer types and an appropriate sub typing hierarchy, and annotate operations and rules with the required types. Use type-checking to reject invalid expressions. Definitions and annotations are manually done, but checking is automatic. Good options if the specs is not going to change much.
+  - Dynamic checks: add assertion checks (conditions to rules) to detect overflow when it happens. Not very much different from falling into a runtime error. Not good enough if we are trying to avoid them in the first place.
+  - Use big numbers in clients (but bad fo efficiency and inter-operability)
+
+- The sub-typing option seems the most viable. We are going to investigate this further and will try to do an example to get a better feeling of this achieves and how much effort it will require. This may result in a proposal for extending the k-beacon-chain. This is expected to add value to this model.
+
+### Review of the Current Version of the Dynamic Model
+
+- Reviewed the main design decisions in the dynamic model
+
+
 ## Meeting 2020-02-04
 - Went over the model specs of Casper in Coq https://github.com/runtimeverification/beacon-chain-verification/tree/master/casper/coq
 - Made good progress on the dynamic model.  The current progress can be found here: https://github.com/runtimeverification/beacon-chain-verification/tree/master/dynamic  We will improve it a bit more, and should be able to submit the first milestone deliverables (i.e., the initial static and dynamic models) by end of this week.
