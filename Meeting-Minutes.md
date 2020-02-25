@@ -1,3 +1,22 @@
+## Meeting 2020-02-25
+
+- Martin continuing the work on bumping the k-beacon-chain specs to 0.10.1, and also looking into incorporating the dynamic checks suggested last time to check overflow.
+- Coq model has two updates: Showing that the assumption highest-justified-block exists, and generalizing safety to k-finalization have almost been completed. Updated specs will be pushed soon. Next steps will be to investigate extending the model with dynamic validators.
+- Working on linking the Coq model with the K model is ongoing. Specifications of assumptions and correctness properties in K are being added.
+- Note: genesis block is assumed both justified and finalized in the paper. 
+
+## Meeting 2020-02-18
+
+### Extending k-beacon-chain to Check for Uint64 Overflow Computations
+
+- Went over a suggested hybrid solution (some where in between static checking and dynamic checking) to address the point raised regarding checking bounds on int in k-beacon-chain.
+- Extending the type with bounds that are updated on operations, and the bounds have checks associated with them.
+- The pure-static-checking approach works well if you don’t have division operation. This can still be done but it will probably require too much annotation.
+- Manual for now but will be helpful as specs evolve. Also correctness of annotation Can also be formally shown correct. 
+
+### The Static and Dynamic Models
+- Work on both models is ongoing.
+
 ## Meeting 2020-02-11
 
 ### Extending k-beacon-chain to check for Uint64 Overflow Computations
