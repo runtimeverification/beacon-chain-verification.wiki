@@ -1,3 +1,8 @@
+## Meeting 2020-03-04
+- On extending the Coq model with dynamic validators and Theorem 8.3 from the paper: this theorem is simply defining new validator sets that now exist due to allowing entering and exiting, and then restating the slashable validator set in terms of these new definitions. 
+- Coq model extension may involve defining explicit validator sets as projections from states. 
+- Updated Danny on the completion of k-finalization and highest justified block assumption weakening. 
+
 ## Meeting 2020-02-25
 
 - Martin continuing the work on bumping the k-beacon-chain specs to 0.10.1, and also looking into incorporating the dynamic checks suggested last time to check overflow.
