@@ -1,7 +1,7 @@
 
 ## Main
 
- * [Combining Ghost and Casper](https://www.overleaf.com/5374235669mhggmhksxpyj) (need to login to overleaf)
+ * [Combining Ghost and Casper](https://arxiv.org/abs/2003.03052) ([On Overleaf](https://www.overleaf.com/5374235669mhggmhksxpyj) -- need to login to overleaf)
  * [Eth 2.0 Specs](https://github.com/ethereum/eth2.0-specs/blob/dev/specs/phase0/beacon-chain.md)
  * [Casper FFG paper](https://arxiv.org/abs/1710.09437)
  * [Phase 0 accompanying resource](https://notes.ethereum.org/s/ByHlx-j6V)
