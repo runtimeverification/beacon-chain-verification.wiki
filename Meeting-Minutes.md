@@ -1,4 +1,17 @@
-## Meeting 2020-03-04
+## Meeting 2020-03-10
+
+Mostly discussions related to Section 8 in the paper:
+- The v-sets on different branches in the checkpoint tree can be different, even at the same height. In theory, this may be because the different blocks in different branches (even at the same height) may include different activation/exit requests. In practice, the implementation limits activations to finalized blocks, but even then there may be different validators existing at different branches, resulting in the v-sets being different.
+  
+- Note that safety is not only affected by changes in v-sets, but also by when slashing happens (the delay between detecting violations of the slashing conditions and when the slashing actually occurs). The paper assumes the ideal case in which slashing happens at time of detection (zero delay).
+
+- Theorem 8.3 gives a bound of zero-slashable validators (so it's possible that no validator is slashed) in the case of having justification links that are too long (spanning many epochs), even if the change in v-sets is bounded (see the [Weak Subjectivity](https://blog.ethereum.org/2014/11/25/proof-stake-learned-love-weak-subjectivity/) article.
+
+- No need to worry about these extreme cases above. The focus should be on modeling and verifying the idealized case considered by the theorem.
+
+- In the setup of the theorem, "last finalized" means implicitly "last shared finalized", i.e. the last finalized block is an ancestor of the two recently finalized and conflicting blocks `B_L` and `B_R`. The statement should intuitively still holds even if that block was not the last finalized, but the proof is probably simpler with that assumption.
+
+## Meeting 2020-03-03
 - On extending the Coq model with dynamic validators and Theorem 8.3 from the paper: this theorem is simply defining new validator sets that now exist due to allowing entering and exiting, and then restating the slashable validator set in terms of these new definitions. 
 - Coq model extension may involve defining explicit validator sets as projections from states. 
 - Updated Danny on the completion of k-finalization and highest justified block assumption weakening. 
