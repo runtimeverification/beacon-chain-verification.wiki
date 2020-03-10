@@ -5,7 +5,7 @@ Mostly discussions related to Section 8 in the paper:
   
 - Note that safety is not only affected by changes in v-sets, but also by when slashing happens (the delay between detecting violations of the slashing conditions and when the slashing actually occurs). The paper assumes the ideal case in which slashing happens at time of detection (zero delay).
 
-- Theorem 8.3 gives a bound of zero-slashable validators (so it's possible that no validator is slashed) in the case of having justification links that are too long (spanning many epochs), even if the change in v-sets is bounded (see the [Weak Subjectivity](https://blog.ethereum.org/2014/11/25/proof-stake-learned-love-weak-subjectivity/) article.
+- Theorem 8.3 gives a bound of zero-slashable validators (so it's possible that no validator is slashed) in the case of having justification links that are too long (spanning many epochs), even if the change in v-sets is bounded (see the [Weak Subjectivity](https://blog.ethereum.org/2014/11/25/proof-stake-learned-love-weak-subjectivity/) article).
 
 - No need to worry about these extreme cases above. The focus should be on modeling and verifying the idealized case considered by the theorem.
 
