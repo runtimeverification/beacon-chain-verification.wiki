@@ -2,17 +2,17 @@
 
 - Follow-up to points raised last time:
 
-  — The subset notation in the paper includes the possibility of the two sets being equal (It does not exclusively mean strict or proper inclusion).
+  - The subset notation in the paper includes the possibility of the two sets being equal (It does not exclusively mean strict or proper inclusion).
 
-  — In Theorem 8.3, the choice of a last final block is not strictly needed; the result holds even if the chosen final block is not the last. But it makes the argument easier to make this assumption.
+  - In Theorem 8.3, the choice of a last final block is not strictly needed; the result holds even if the chosen final block is not the last. But it makes the argument easier to make this assumption.
 
-— Project on track to finishing the second major milestone (coq and k models + proofs) by the end of April. The report will follow soon after.
+- Project on track to finishing the second major milestone (coq and k models + proofs) by the end of April. The report will follow soon after.
 
-— Beacon Chain Specs: 
+- Beacon Chain Specs: 
 
-  — There is an update to Ethe2.0 specs,  namely 0.11.0. Martin will take care of bumping the K specs up to this version.
+  - There is an update to Ethe2.0 specs,  namely 0.11.0. Martin will take care of bumping the K specs up to this version.
 
-  — Martin is also finalizing overflow checking changes. Running tests with handcrafted parameters seems to work fine, but running full-fledged mainnet tests causes K to fail (this will be further investigated).
+  - Martin is also finalizing overflow checking changes. Running tests with handcrafted parameters seems to work fine, but running full-fledged mainnet tests causes K to fail (this will be further investigated).
 
 ## Meeting 2020-03-10
 
