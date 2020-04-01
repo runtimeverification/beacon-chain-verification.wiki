@@ -1,3 +1,17 @@
+## Meeting 2020-03-31
+
+- The generalization of the Coq model to support dynamic validators is complete and the PR will be merged soon. The next major step is show the bound of Theorem 8.3.  
+
+- The proof of Theorem 8.3 in the paper does not seem to use Lemma 8.2 properly. The Lemma's conclusion states that there exists two blocks BL and BR and quorum sets VL \subset vSet(BL) and VR \subset vSet(BR) whose intersection is slashable. The proof, however, seems to take BL and BR given by the lemma to be the conflicting finalized blocks themselves (given in the setup of the theorem), which is not true generally. This point will be investigated further.
+
+- Work on the K model is progressing. We are defining the properties needed to link the the two models and their proofs.
+
+## Meeting 2020-03-24
+
+- Work on generalizing the Coq model to support dynamic validator sets is almost complete. PR will be made soon.
+- Liveness in the generalized model seems to require an additional assumption: Votes for a source-target pair must come from validators belonging to the validator set of the target. This is not surprising as the implementation checks that this holds, but the model has to make this assumption explicit for the liveness proof.
+- Work (by Martin) on specifying overflow checks in the K beacon chain specification is ongoing. 
+
 ## Meeting 2020-03-17
 
 - Follow-up to points raised last time:
