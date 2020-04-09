@@ -1,3 +1,18 @@
+## Meeting 2020-04-07
+
+- Work on formalizing the proof of Theorem 8.3 in the paper is ongoing. The weight function is now defined in terms of a newly introduced function that gives the stake of a validator. Properties of the new weight function need to be formalized and proved first.
+ 
+- The pending issue in the proof of theorem 8.3 (relating to how the theorem uses lemma 8.2) will be discussed further later on.
+
+- In the K model, properties about validator exits and activations have been specified and proved. The model is now being extended to specify rewards and penalties.
+
+- Discussed generally comments received about the deposit contract, its formalization in K, and potential ideas about how take this effort further.
+
+- Discussed design rationale for eager vs. lazy updates to the list of activations and exits.
+
+- Note: it’s possible that an active validator’s stake reaches zero while still being active in the pending exit queue. This possibility thus needs to be considered in the models. 
+
+
 ## Meeting 2020-03-31
 
 - The generalization of the Coq model to support dynamic validators is complete and the PR will be merged soon. The next major step is show the bound of Theorem 8.3.  
