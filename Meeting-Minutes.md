@@ -1,3 +1,15 @@
+## Meeting 2020-04-14
+
+### Beacon Chain
+
+- Work on both the Coq and K models is ongoing. The end of the month is still our target to complete these final tasks. The report will follow.
+
+### Deposit Contract
+
+- There is interest in re-verification of the deposit contract's implementation in solidity, if it can be done within a 4-week timeframe. 
+
+- Although the new implementation is not yet ready, it's not expected to be very much different from the original. Another possibility is to re-verify based on an abstraction of the implementation. 
+
 ## Meeting 2020-04-07
 
 - Work on formalizing the proof of Theorem 8.3 in the paper is ongoing. The weight function is now defined in terms of a newly introduced function that gives the stake of a validator. Properties of the new weight function need to be formalized and proved first.
