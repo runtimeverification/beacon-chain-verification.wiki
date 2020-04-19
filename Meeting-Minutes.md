@@ -8,7 +8,7 @@
 
 - There is interest in re-verification of the deposit contract's implementation in solidity, if it can be done within a 4-week timeframe. 
 
-- Although the new implementation is not yet ready, it's not expected to be very much different from the original. Another possibility is to re-verify based on an abstraction of the implementation. 
+- Although the new implementation is not yet ready, it's not expected to be very much different from the original.
 
 ## Meeting 2020-04-07
 
