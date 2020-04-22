@@ -2,6 +2,26 @@
 
 ### Beacon Chain
 
+- Coq Model: Discussion with Yan of a few aspects of Theorem 8.3 suggested by the formalization in Coq. Yan confirmed the following points:
+
+  - The first two sentences of the proof of the theorem can be improved by making the application of Lemma 8.2 more explicit
+
+  - The choice of block b0 is just to give a reference point in time. The block need not be finalized, nor does it need to be an ancestor of blocks bL and bR.
+
+  - Although the theorem's bound is proved correct, the theorem does no guarantee that the bound will always be meaningful or useful (this depends on the choice of b0 and how much change in validator sets has occurred across the considered blocks).
+
+- K model: Went through updates on modeling rewards and penalties and proofs of their properties.
+
+### Deposit Contract
+
+- The deposit contract now has an implementation in solidity and EF would like to engage RV in re-verifying the contract, based on our previous engagement.
+
+- May 8 is a potential start date for the engagement, with the goal of completing it within 4 weeks.
+
+## Meeting 2020-04-14
+
+### Beacon Chain
+
 - Work on both the Coq and K models is ongoing. The end of the month is still our target to complete these final tasks. The report will follow.
 
 ### Deposit Contract
