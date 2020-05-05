@@ -1,4 +1,16 @@
-## Meeting 2020-04-14
+## Meeting 2020-05-05
+
+## Meeting 2020-04-28
+
+### Beacon Chain
+
+- Coq model: work on finalizing the theorem's proof is ongoing. Aditya (EF) joined to audit the specs and think of ways the specs may be used to suggest/evaluate improvements to the protocol.
+
+- K model: more properties of rewards and penalties in the model were proved.
+
+- Gave a quick overview of the two models to help bring Aditya up to speed.
+
+## Meeting 2020-04-21
 
 ### Beacon Chain
 
