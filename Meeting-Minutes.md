@@ -1,5 +1,13 @@
 ## Meeting 2020-05-05
 
+### Beacon Chain
+
+- Both the Coq model and the K model are now complete, pending only a few minor improvements. 
+
+- Gave a quick walkthrough of the slashable bound theorem mechanization in the Coq model.
+
+- Next up is more documentation and the report.
+
 ## Meeting 2020-04-28
 
 ### Beacon Chain
