@@ -2,11 +2,9 @@
 
 - Highlights comparing and contrasting the Coq specification against the Gasper paper are now being maintained int he repo's wiki. These and more will be part of the report.
 
-- Phase 3:
-
+- Preliminary discussion for Phase 3:
   - Discussed briefly the potential gap between the Gasper paper/Coq model/K model on one side and the Python specs on the other regarding what v-set (or balance) is used when justifying a block at epoch e. The paper and the models assume that the v-set and balance of epoch e is used, while the implementation may use epochs e+1 or e+2. Perhaps having something similar to Theorem 8.3 to give a bound or using the same theorem for that are possible options. This will be revisited later in the context of the work that will need to be done for Phase 3.
-
- - Discussed a general idea to make phase 3 more manageable within a reasonable timeframe, which is that the abstract K model may be detailed enough that with additional reasonable effort can be extended to support running the Eth2.0 spec tests. Extending the model and proving its properties may actually be enough to show safety and liveness holds in the implementation, without having to bring the very detailed concrete K model closer to the abstract model. This still needs to be investigated further as we prepare for Phase 3.
+  - Discussed a general idea to make phase 3 more manageable within a reasonable timeframe, which is that the abstract K model may be detailed enough that with additional reasonable effort can be extended to support running the Eth2.0 spec tests. Extending the model and proving its properties may actually be enough to show safety and liveness holds in the implementation, without having to bring the very detailed concrete K model closer to the abstract model. This still needs to be investigated further as we prepare for Phase 3.
 
 
 ## Meeting 2020-05-12
