@@ -16,4 +16,4 @@ These are in addition to assumptions given explicitly in the paper, like the ass
 
 - Finalization does not assume that the genesis block is finalized (it’s probably provable, but the results do not require making it an assumption).
 
-- The slashable bound theorem does not make the assumption that B0 is finalized (the paper removed this assumption recently).
+- The slashable bound theorem does not make the assumption that the reference block B0 is finalized (the paper removed this assumption recently).
