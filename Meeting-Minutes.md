@@ -1,3 +1,7 @@
+## Meeting 2020-05-12
+
+- The technical report that is being worked on will focus on the Coq model and the mechanization of the safety and liveness proofs. The K model will have expanded documentation (in `md` format) for the time being. A longer technical report covering the K model may be prepared later.
+
 ## Meeting 2020-05-05
 
 ### Beacon Chain
