@@ -1,3 +1,8 @@
+## Meeting 2020-05-27
+
+- Coq report is still work-in-progress.
+- Discussion of the deposit re-verification effort.
+
 ## Meeting 2020-05-19
 
 - Highlights comparing and contrasting the Coq specification against the Gasper paper are now being maintained int he repo's wiki. These and more will be part of the report.
