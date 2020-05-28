@@ -1,4 +1,4 @@
-## Meeting 2020-05-27
+## Meeting 2020-05-26
 
 - Coq report is still work-in-progress.
 - Discussion of the deposit re-verification effort.
