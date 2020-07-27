@@ -23,7 +23,7 @@ Let `E` be the exited stake (`NE + VE`). For brevity, we use `V` for `weight(V)`
 So the goal is to guarantee `V >= 2/3 V_(n-1)`, which is equivalent to the following (assuming `V_n` and `V_(n-1)` are positive):
 
 ```
-V / V_(n-1) >= (2/3) * ((VE + VS + NE + NS) / V_(n-1)
+V / V_(n-1) >= (2/3) * ((VE + VS + NE + NS) / V_(n-1))
 <=>
 V / V_(n-1) >= (2/3) * (E / V_(n-1) + V_n / V_(n-1) - A / V_(n-1))
 <=>
