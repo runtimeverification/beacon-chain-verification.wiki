@@ -20,7 +20,7 @@ Therefore, to use `V_n` instead of `V_(n-1)` when deciding majority of `V`, we n
 
 Let `E` be the exited stake (`NE + VE`). For brevity, we use `V` for `weight(V)` (instead of the set `V` itself) below.
 
-So the goal is guarantee `V >= 2/3 V_(n-1)`, which is equivalent to the following (assuming `V_n` and `V_(n-1)` are positive):
+So the goal is to guarantee `V >= 2/3 V_(n-1)`, which is equivalent to the following (assuming `V_n` and `V_(n-1)` are positive):
 
 ```
 V / V_(n-1) >= (2/3) * ((VE + VS + NE + NS) / V_(n-1)
