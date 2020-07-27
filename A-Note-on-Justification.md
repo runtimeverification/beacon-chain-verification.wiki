@@ -10,7 +10,7 @@ Also, when computing the attesting balance, only validators belonging to the act
 
 The discrepency is when deciding whether we have a supermajority link: the K model (as per Gasper and its Coq formalization) uses the condition: `weight(V) >= 2/3 weight(V_(n-1))`, while the python spec uses: `weight(V) >= 2/3 weight(V_n)`. As the active validator set is dynamic, the ratios `weight(V) / weight(V_(n-1))` and `weight(V) /weight(V_n)` may be different. Joining validators reduce the relative weight of `V` w.r.t. the new set `V_n` , exiting validators who have voted for this link reduce the relative weight of what remains of `V` w.r.t `V_n`, and exiting validators who have not voted for this link increase the relative weight of `V` w.r.t `V_n`.
 
-Therefore, to use `V_n` instead of `V_(n-1)` when deciding majority of `V`, we need to guarantee that the property `weight(V) >= 2/3 weight(V_(n-1))` still holds. In other words, what bounds on activations and exists from `V_(n-1)` to `V_n` would guarantee the property above when using `V_n`? We can get these bounds through some simple arithmetic manipulations of the target condition. In the diagram above,
+Therefore, to use `V_n` instead of `V_(n-1)` when deciding majority of `V`, we need to guarantee that the property `weight(V) >= 2/3 weight(V_(n-1))` still holds. In other words, what bounds on activations and exits from `V_(n-1)` to `V_n` would guarantee the property above when using `V_n`? We can get these bounds through some simple arithmetic manipulations of the target condition. In the diagram above,
 
 - **`VE`**: The weight of validators voted and later exited  
 - **`VS`**: The weight of validators voted and stayed
