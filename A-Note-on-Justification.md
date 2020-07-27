@@ -2,7 +2,7 @@
 
 Suppose the current epoch is `n` (with epoch boundary block `B_n` and vset `V_n`). The previous epoch is `n-1` (and its boundary block is `B_(n-1)` and its vset is `V_(n-1)`). Suppose we are processing justification for `n-1`, i.e. the function `processJustification` in the K model or the function `process_justification_and_finalization` in the python Beacon Chain specs. Let `V` be the set of validators that have published votes with target block `B_(n-1)`. (Note that `V` is a subset of `V_(n-1)` unless a voting validator's stake increases in the current epoch, which is possible, but it does not affect the analysis below since incresing the stake of voting validators results in a weaker condition to be guranteed). The diagram below illustrates the setup.
 
-![](https://github.com/runtimeverification/beacon-chain-verification/resources/Notes-on-justification-diagram.png)
+![](https://github.com/runtimeverification/beacon-chain-verification/blob/master/resources/Notes-on-justification-diagram.png)
 
 The pending attestations for the current epoch `n` are used (this I suppose is so to accommodate attestations arriving late), but only attestations whose FFG vote target is `B_(n-1)` are considered. (It looks to me that both the K model and the python specs agree on this)
 
