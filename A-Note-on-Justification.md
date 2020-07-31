@@ -33,3 +33,64 @@ V / V_n >= (2/3) + (2/3) * (E / V_(n)) - (2/3) * (A / V_n)
 
 ```
 which gives the bound on the ratio `V / V_n` in terms of `E` and `A`, which can be checked in the implementation.
+
+
+## _Generalized_ Minimum Slashable Bound for Dynamic Validators
+
+Suppose that we are trying to justify an epoch n-1, at the beginning of epoch n.
+
+Let:
+- `Total(x)` be the total amount of active stakes at epoch x, of all validators.
+- `Vote(x)` be the total amount of active stakes at epoch x, of the validators who attest to the boundary block of epoch n-1.
+
+Then, by the definition of the Gasper paper, the epoch n-1 can be justified only when `Vote(n-1) / Total(n-1)` is more than 2/3.
+
+However, in the eth2 python spec, the epoch n-1 can be justified if `Vote(n) / Total(n)` is more than 2/3.
+
+Clearly, `Vote(n) / Total(n)` could be different from `Vote(n-1) / Total(n-1)` because of the dynamic validator set, and here we are interested in the _lower bound_ of `Vote(n-1) / Total(n-1)` in case of `Vote(n) / Total(n) >= 2/3`.
+
+Now let:
+- `a * Total(n-1)` and `e * Total(n-1)`, resp., be the total amount of increased and decreased, resp., active stakes (from epoch n-1 to epoch n) of the attesting validators.
+- `a' * Total(n-1)` and `e' * Total(n-1)`, resp., be the total amount of increased and decreased, resp., active stakes (from epoch n-1 to epoch n) of other validators (including newly joined validators).
+
+Then, we have:
+- Vote(n) = Vote(n-1) + Total(n-1) * (a - e)
+- Total(n) = Total(n-1) * (1 + a + a' - e - e')
+
+Now, assume that `Vote(n) >= 2/3 * Total(n)`.
+Then, we have:
+```
+Vote(n-1) + Total(n-1) * (a - e)  >=  2/3 * Total(n-1) * (1 + a + a' - e - e')
+```
+Thus, we have:
+```
+Vote(n-1) >= 2/3 * Total(n-1) * (1 + (a' - a/2) - (e' - e/2))
+```
+
+In other words, in the eth2 python spec (thus all other clients), the epoch n-1 can be justified only when `Vote(n-1) / Total(n-1)` is more than:
+```
+2/3 * (1 + (a' - a/2) - (e' - e/2))
+```
+which could be larger or smaller than `2/3` that is required in the Gasper paper definition.
+
+Here:
+- the rewards contribute to `a` and `a'`
+- the penalties contribute to `e` and `e'`
+- the additional deposits contribute to `a` and `a'`
+- the stakes of newly activated validators contribute to only `a'` (but not `a`)
+- the stakes of exited validators contribute to `e` and `e'`
+- the slashed stakes contribute to `e` and `e'`
+
+#### Conclusion:
+
+Let `p = 2/3 * (1 + (a' - a/2) - (e' - e/2))`.
+
+Then, in Theorem 8.3 in the Gasper paper, the minimum slashable bound should be updated from:
+```
+max(w(VL)−aL−eR,w(VR)−aR−eL) − w(VL)/3 − w(VR)/3
+```
+to:
+```
+max(w(VL)−aL−eR,w(VR)−aR−eL) − w(VL)*(1-p) − w(VR)*(1-p)
+```
+that is, replacing `1/3` by `(1-p)`.
